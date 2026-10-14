@@ -1,0 +1,5 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateUnits": "n/a",
+  "iEEGCoordinateSystemDescription": "The release has no electrode coordinates or imaging; x, y, z = n/a. group = label prefix (electrode shaft)."
+}

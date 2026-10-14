@@ -1,0 +1,27 @@
+# Hippocampal responses to network-targeted intracranial stimulation (Zenodo 7294929)
+
+Continuous intracranial EEG of 8 patients (5.87 h) released on Zenodo by Sarah M Lurie, James E Kragel, Stephan U Schuele, Joel L Voss as
+"Data and scripts pertaining to "Human hippocampal responses to network intracranial stimulation vary with theta phase"" (doi:10.5281/zenodo.7294929, licence CC-BY, Zenodo licence id 'cc-by' without version), together with the MATLAB analysis code of the article
+"Human hippocampal responses to network intracranial stimulation vary with theta phase".
+
+## Content
+- `sub-NN/ieeg/sub-NN_task-stim_ieeg.*`: the release's `subjN.mat` (`data.eeg_raw`, one vector per channel) written
+  unchanged as BrainVision float32 (max float64->float32 rounding error in code/conversion_report.json). Sampling rate 1000 Hz
+  is taken from the release code (`indiv_preproc.m`: `sr=1000`); the .mat files do not store it. Unit: microvolts assumed
+  (the release does not state it; the authors' artefact threshold of +-400 in `indiv_preproc.m` is consistent with uV).
+- Channel labels as released (`<contact>-<reference>`, e.g. `C10-REF1`). Channel type SEEG is assumed (the release does not state the
+  electrode type; the analysed channels are hippocampal and amygdala contacts). `channels.tsv` description marks the
+  hippocampal and control-region channels the authors analysed (`data.hcchans`, `data.controlchans` with
+  `data.controllabels`), their bipolar partners, and the global-average reference set (`data.refidx`).
+- Empty or duplicated labels in `data.labels` (if any) are renamed `unlabelledN` / `<label>_dupN` (list in code/conversion_report.json,
+  key renamed_channels; original label in the channel description).
+- The trace of the stimulated contact (`data.stim`, label `data.stim_label`) is added as a MISC channel when that label is not
+  among the recorded channels.
+- `events.tsv`: `stimulation` = every pulse in `data.stimidx` (release indices are 1-based; `sample` here is 0-based);
+  `rest_period` = the authors' stimulation-free periods (`data.restperiod`).
+- No electrode coordinates, imaging, age or sex are in the release (`electrodes.tsv` x/y/z = n/a).
+- `sourcedata/zenodo-7294929/`: the release files (data and code) with MAT text-header creation dates reduced to day 01
+  (manifest with sha-256 before/after); `subject_data.zip` is included as released.
+
+## Provenance
+Converted by the ieeg-nemar-20261005 campaign (convert_20261014, slice 3) with `code/cv3_conv_lit186.py`.

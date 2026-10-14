@@ -1,0 +1,41 @@
+{
+  "Name": "Hippocampal responses to network-targeted intracranial stimulation: continuous iEEG of 8 patients (Zenodo 7294929)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY (Zenodo licence id 'cc-by', version not stated in the record)",
+  "Authors": [
+    "Sarah M Lurie",
+    "James E Kragel",
+    "Stephan U Schuele",
+    "Joel L Voss"
+  ],
+  "HowToAcknowledge": "Cite the Zenodo dataset doi:10.5281/zenodo.7294929 (Sarah M Lurie, James E Kragel, Stephan U Schuele, Joel L Voss) and the associated article.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.7294929",
+    "https://zenodo.org/records/7294929",
+    "10.1101/2022.02.28.482345"
+  ],
+  "Keywords": [
+    "intracranial EEG",
+    "hippocampus",
+    "electrical stimulation",
+    "theta phase",
+    "evoked potentials"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.7294929",
+      "URL": "https://zenodo.org/records/7294929",
+      "Version": "Zenodo version 2.0 (2022-03-02)"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "cv3_conv_lit186.py",
+      "Description": "Per-channel continuous vectors (data.eeg_raw) and the stimulated-contact trace (data.stim) written as BrainVision float32; stimulation pulses and rest periods as events. Code in code/."
+    }
+  ],
+  "EthicsApprovals": [
+    "n/a: not stated in the Zenodo record; see the associated article"
+  ]
+}

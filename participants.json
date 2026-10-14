@@ -1,0 +1,11 @@
+{
+  "age": {
+    "Description": "not in the release"
+  },
+  "sex": {
+    "Description": "not in the release"
+  },
+  "source_file": {
+    "Description": "release file (subjN.mat; N = participant number)"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "TaskName": "stim",
+  "TaskDescription": "Intracranial single-pulse stimulation of a network-targeted contact while recording from hippocampus and other contacts; stimulation-free rest periods marked by the authors (data.restperiod). See the article and Zenodo record.",
+  "Instructions": "n/a",
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a",
+  "Manufacturer": "n/a",
+  "iEEGReference": "Channel labels carry the recording reference as released (e.g. 'C10-REF1' = contact C10 referenced to REF1); values as released in data.eeg_raw (the authors re-reference to a global average or bipolar montage only in their analysis code)",
+  "iEEGPlacementScheme": "Clinical intracranial electrodes for epilepsy monitoring; hippocampal and control-region (amygdala / prefrontal) channels as listed by the authors",
+  "ElectricalStimulation": true,
+  "ElectricalStimulationParameters": "Stimulated contact B10-REF1 (bipolar partner B11-REF1) per data.stim_label / data.stim_bipref; 1766 pulses (data.stimidx). Pulse parameters: see the article.",
+  "SamplingFrequency": 1000.0,
+  "RecordingDuration": 2659.0,
+  "RecordingType": "continuous",
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 121,
+  "DBSChannelCount": 0,
+  "EEGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0
+}

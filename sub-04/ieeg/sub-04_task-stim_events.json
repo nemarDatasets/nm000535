@@ -1,0 +1,14 @@
+{
+  "trial_type": {
+    "Levels": {
+      "stimulation": "stimulation pulse (data.stimidx, 1-based sample in the release)",
+      "rest_period": "stimulation-free rest period chosen by the authors (data.restperiod [start stop])"
+    }
+  },
+  "sample": {
+    "Description": "0-based sample (release index - 1)"
+  },
+  "rest_period_index": {
+    "Description": "index into data.restperiod"
+  }
+}
