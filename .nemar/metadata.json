@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Lurie-2022-human-10.1101/2022.02.28.482345",
+  "description": "Continuous intracranial EEG recordings from eight patients (approximately 5.87 hours) collected during network-targeted intracranial electrical stimulation, with hippocampal and control-region channels identified. The dataset supports analysis of how hippocampal evoked responses to stimulation vary with theta phase. It includes stimulation pulse and rest-period events along with the MATLAB analysis code from the associated article.",
+  "methods_description": "Continuous intracranial EEG was sampled at 1000 Hz (taken from the release analysis code). Channels are labelled as contact-reference pairs, with stimulation pulses marked as events and stimulation-free rest periods annotated. The stimulated contact trace is included as a MISC channel when it is not among the recorded channels. Data were converted from MATLAB files to BrainVision float32 format.",
+  "license": "CC-BY (Zenodo licence id 'cc-by', version not stated in the record)",
+  "dataset_type": "raw",
   "authors": {
     "Sarah M Lurie": {
       "orcid": "0000-0003-2986-688X",
@@ -28,6 +33,27 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "Hippocampus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
+    },
+    {
+      "term": "electrical stimulation"
+    },
+    {
+      "term": "theta phase"
+    },
+    {
+      "term": "Evoked Potentials",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005071"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.7294929",
@@ -50,16 +76,13 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Hippocampal responses to network-targeted intracranial stimulation: continuous iEEG of 8 patients (Zenodo 7294929)",
-  "license": "CC-BY (Zenodo licence id 'cc-by', version not stated in the record)",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
-    "21.12 GB (26 files)"
+    "21.12 GB (27 files)"
   ],
   "formats": [
     ".eeg",
@@ -70,30 +93,8 @@
     ".tsv",
     ".vhdr",
     ".vmrk",
+    ".yml",
     ".zip"
   ],
-  "description": "Continuous intracranial EEG recordings from 8 patients (5.87 hours in total) obtained during network-targeted electrical stimulation of the hippocampus. The dataset includes stimulation pulse events, stimulation-free rest periods, and the trace of the stimulated contact. It accompanies a study showing that human hippocampal responses to network intracranial stimulation vary with theta phase. MATLAB analysis code from the original release is included.",
-  "methods_description": "Continuous intracranial EEG was recorded at 1000 Hz from hippocampal and amygdala contacts during electrical stimulation. The original MATLAB data files were converted to BrainVision float32 format. Stimulation pulses and rest periods are annotated as events.",
-  "keywords": [
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "Hippocampus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
-    },
-    {
-      "term": "electrical stimulation"
-    },
-    {
-      "term": "theta phase"
-    },
-    {
-      "term": "Evoked Potentials",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005071"
-    }
-  ],
-  "source_hash": "f88b9d27b5644a551fe3c5a6bdba9d1db703847d50d9d1e288defe0549e8155f"
+  "source_hash": "e7d1d2e365edb6d7aa32859f9e5dc34d440a6860b1e6b60f99c972eb6543ba33"
 }
