@@ -9,14 +9,18 @@ Continuous intracranial EEG of 8 patients (5.87 h) released on Zenodo by Sarah M
   unchanged as BrainVision float32 (max float64->float32 rounding error in code/conversion_report.json). Sampling rate 1000 Hz
   is taken from the release code (`indiv_preproc.m`: `sr=1000`); the .mat files do not store it. Unit: microvolts assumed
   (the release does not state it; the authors' artefact threshold of +-400 in `indiv_preproc.m` is consistent with uV).
-- Channel labels as released (`<contact>-<reference>`, e.g. `C10-REF1`). Channel type SEEG is assumed (the release does not state the
-  electrode type; the analysed channels are hippocampal and amygdala contacts). `channels.tsv` description marks the
+- Channel labels as released (`<contact>-<reference>`, e.g. `C10-REF1`). Channel type SEEG is assumed for the intracranial
+  contacts (the release does not state the electrode type; the analysed channels are hippocampal and amygdala contacts).
+  Other labels: sub-01 has 21 scalp EEG channels (`sFp1-REF1` ... `sT2-REF1`, type EEG) and a DC input `DC04()` that is 0
+  throughout (type TRIG, bad); sub-07 has 9 channels with empty release labels (`unlabelled40`-`unlabelled48`, type MISC, not flat,
+  source unknown) and its reference `REF3` (type REF); sub-08 has 37 inputs labelled `empty1`-`empty37` (type MISC, bad: no electrode,
+  floating) and its reference `REF1` (type REF). `channels.tsv` description marks the
   hippocampal and control-region channels the authors analysed (`data.hcchans`, `data.controlchans` with
   `data.controllabels`), their bipolar partners, and the global-average reference set (`data.refidx`).
 - Empty or duplicated labels in `data.labels` (if any) are renamed `unlabelledN` / `<label>_dupN` (list in code/conversion_report.json,
   key renamed_channels; original label in the channel description).
-- The trace of the stimulated contact (`data.stim`, label `data.stim_label`) is added as a MISC channel when that label is not
-  among the recorded channels.
+- The trace of the stimulated contact (`data.stim`, label `data.stim_label`) is identical to that recorded channel in 7 subjects and
+  is not repeated. In sub-07 `data.stim` differs from the `RA8` channel (correlation 0.14) and is not included.
 - `events.tsv`: `stimulation` = every pulse in `data.stimidx` (release indices are 1-based; `sample` here is 0-based);
   `rest_period` = the authors' stimulation-free periods (`data.restperiod`).
 - No electrode coordinates, imaging, age or sex are in the release (`electrodes.tsv` x/y/z = n/a).

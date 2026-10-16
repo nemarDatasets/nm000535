@@ -38,13 +38,13 @@ RQ12	SEEG	uV	n/a	n/a	1000.0	n/a	RQ	good	n/a	intracranial contact (release label 
 RQ13	SEEG	uV	n/a	n/a	1000.0	n/a	RQ	good	n/a	intracranial contact (release label kept); member of the authors' global-average reference set (data.refidx)
 RQ14	SEEG	uV	n/a	n/a	1000.0	n/a	RQ	good	n/a	intracranial contact (release label kept)
 RQ15	SEEG	uV	n/a	n/a	1000.0	n/a	RQ	good	n/a	intracranial contact (release label kept)
-unlabelled40	SEEG	uV	n/a	n/a	1000.0	n/a	unlabelled	good	n/a	release label '' (empty or duplicated in data.labels; renamed here to keep channel names unique)
-unlabelled41	SEEG	uV	n/a	n/a	1000.0	n/a	unlabelled	good	n/a	release label '' (empty or duplicated in data.labels; renamed here to keep channel names unique)
-unlabelled42	SEEG	uV	n/a	n/a	1000.0	n/a	unlabelled	good	n/a	release label '' (empty or duplicated in data.labels; renamed here to keep channel names unique)
-unlabelled43	SEEG	uV	n/a	n/a	1000.0	n/a	unlabelled	good	n/a	release label '' (empty or duplicated in data.labels; renamed here to keep channel names unique)
-unlabelled44	SEEG	uV	n/a	n/a	1000.0	n/a	unlabelled	good	n/a	release label '' (empty or duplicated in data.labels; renamed here to keep channel names unique)
-unlabelled45	SEEG	uV	n/a	n/a	1000.0	n/a	unlabelled	good	n/a	release label '' (empty or duplicated in data.labels; renamed here to keep channel names unique)
-unlabelled46	SEEG	uV	n/a	n/a	1000.0	n/a	unlabelled	good	n/a	release label '' (empty or duplicated in data.labels; renamed here to keep channel names unique)
-unlabelled47	SEEG	uV	n/a	n/a	1000.0	n/a	unlabelled	good	n/a	release label '' (empty or duplicated in data.labels; renamed here to keep channel names unique)
-unlabelled48	SEEG	uV	n/a	n/a	1000.0	n/a	unlabelled	good	n/a	release label '' (empty or duplicated in data.labels; renamed here to keep channel names unique)
-REF3	SEEG	uV	n/a	n/a	1000.0	n/a	REF	good	n/a	intracranial contact (release label kept)
+unlabelled40	MISC	uV	n/a	n/a	1000.0	n/a	unlabelled	n/a	content unknown: the release label is empty	release label '' (empty or duplicated in data.labels; renamed here to keep channel names unique); not flat (SD 339), signal source not identified
+unlabelled41	MISC	uV	n/a	n/a	1000.0	n/a	unlabelled	n/a	content unknown: the release label is empty	release label '' (empty or duplicated in data.labels; renamed here to keep channel names unique); not flat (SD 340), signal source not identified
+unlabelled42	MISC	uV	n/a	n/a	1000.0	n/a	unlabelled	n/a	content unknown: the release label is empty	release label '' (empty or duplicated in data.labels; renamed here to keep channel names unique); not flat (SD 298), signal source not identified
+unlabelled43	MISC	uV	n/a	n/a	1000.0	n/a	unlabelled	n/a	content unknown: the release label is empty	release label '' (empty or duplicated in data.labels; renamed here to keep channel names unique); not flat (SD 337), signal source not identified
+unlabelled44	MISC	uV	n/a	n/a	1000.0	n/a	unlabelled	n/a	content unknown: the release label is empty	release label '' (empty or duplicated in data.labels; renamed here to keep channel names unique); not flat (SD 345), signal source not identified
+unlabelled45	MISC	uV	n/a	n/a	1000.0	n/a	unlabelled	n/a	content unknown: the release label is empty	release label '' (empty or duplicated in data.labels; renamed here to keep channel names unique); not flat (SD 352), signal source not identified
+unlabelled46	MISC	uV	n/a	n/a	1000.0	n/a	unlabelled	n/a	content unknown: the release label is empty	release label '' (empty or duplicated in data.labels; renamed here to keep channel names unique); not flat (SD 341), signal source not identified
+unlabelled47	MISC	uV	n/a	n/a	1000.0	n/a	unlabelled	n/a	content unknown: the release label is empty	release label '' (empty or duplicated in data.labels; renamed here to keep channel names unique); not flat (SD 336), signal source not identified
+unlabelled48	MISC	uV	n/a	n/a	1000.0	n/a	unlabelled	n/a	content unknown: the release label is empty	release label '' (empty or duplicated in data.labels; renamed here to keep channel names unique); not flat (SD 300), signal source not identified
+REF3	REF	uV	n/a	n/a	1000.0	n/a	REF	good	n/a	recording reference electrode signal as released (release label kept)

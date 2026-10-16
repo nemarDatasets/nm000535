@@ -1,2 +1,9 @@
+1.0.1 2026-10-16
+  - channels.tsv: non-intracranial channels no longer typed SEEG: sub-01 scalp EEG (21) -> EEG and DC04() -> TRIG (all zeros, bad);
+    sub-07 unlabelled40-48 -> MISC and REF3 -> REF; sub-08 empty1-37 -> MISC (bad) and REF1 -> REF. Counts in ieeg.json updated.
+  - electrodes.tsv: DC04() and emptyN rows removed.
+  - README: channel types; the paragraph on a MISC stimulation-trace channel replaced (no such channel exists; data.stim equals
+    the stimulated channel except in sub-07). Reported by Julien, 16 Oct 2026.
+
 1.0.0 2026-10-14
   - BIDS repackaging of Zenodo record 7294929 for NEMAR (convert_20261014 slice 3).

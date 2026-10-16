@@ -108,25 +108,25 @@ O12-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	O	good	n/a	intracranial contact (release la
 O13-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	O	good	n/a	intracranial contact (release label kept)
 O14-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	O	good	n/a	intracranial contact (release label kept)
 O15-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	O	good	n/a	intracranial contact (release label kept)
-sFp1-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	sFp	good	n/a	intracranial contact (release label kept)
-sF7-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	sF	good	n/a	intracranial contact (release label kept)
-sT7-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	sT	good	n/a	intracranial contact (release label kept)
-sP7-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	sP	good	n/a	intracranial contact (release label kept)
-sO1-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	sO	good	n/a	intracranial contact (release label kept)
-sFp2-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	sFp	good	n/a	intracranial contact (release label kept)
-sF8-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	sF	good	n/a	intracranial contact (release label kept)
-sT8-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	sT	good	n/a	intracranial contact (release label kept)
-sP8-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	sP	good	n/a	intracranial contact (release label kept)
-sO2-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	sO	good	n/a	intracranial contact (release label kept)
-sF3-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	sF	good	n/a	intracranial contact (release label kept)
-sC3-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	sC	good	n/a	intracranial contact (release label kept)
-sP3-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	sP	good	n/a	intracranial contact (release label kept)
-sF4-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	sF	good	n/a	intracranial contact (release label kept)
-sC4-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	sC	good	n/a	intracranial contact (release label kept)
-sP4-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	sP	good	n/a	intracranial contact (release label kept)
-sFZ-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	sFZ	good	n/a	intracranial contact (release label kept)
-sCZ-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	sCZ	good	n/a	intracranial contact (release label kept)
-sPZ-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	sPZ	good	n/a	intracranial contact (release label kept)
-sT1-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	sT	good	n/a	intracranial contact (release label kept)
-sT2-REF1	SEEG	uV	n/a	n/a	1000.0	REF1	sT	good	n/a	intracranial contact (release label kept)
-DC04()	SEEG	uV	n/a	n/a	1000.0	n/a	DC	good	n/a	intracranial contact (release label kept)
+sFp1-REF1	EEG	uV	n/a	n/a	1000.0	REF1	sFp	good	n/a	scalp EEG electrode (release label kept: 's' + 10-20 position), recorded against the same reference as the intracranial contacts
+sF7-REF1	EEG	uV	n/a	n/a	1000.0	REF1	sF	good	n/a	scalp EEG electrode (release label kept: 's' + 10-20 position), recorded against the same reference as the intracranial contacts
+sT7-REF1	EEG	uV	n/a	n/a	1000.0	REF1	sT	good	n/a	scalp EEG electrode (release label kept: 's' + 10-20 position), recorded against the same reference as the intracranial contacts
+sP7-REF1	EEG	uV	n/a	n/a	1000.0	REF1	sP	good	n/a	scalp EEG electrode (release label kept: 's' + 10-20 position), recorded against the same reference as the intracranial contacts
+sO1-REF1	EEG	uV	n/a	n/a	1000.0	REF1	sO	good	n/a	scalp EEG electrode (release label kept: 's' + 10-20 position), recorded against the same reference as the intracranial contacts
+sFp2-REF1	EEG	uV	n/a	n/a	1000.0	REF1	sFp	good	n/a	scalp EEG electrode (release label kept: 's' + 10-20 position), recorded against the same reference as the intracranial contacts
+sF8-REF1	EEG	uV	n/a	n/a	1000.0	REF1	sF	good	n/a	scalp EEG electrode (release label kept: 's' + 10-20 position), recorded against the same reference as the intracranial contacts
+sT8-REF1	EEG	uV	n/a	n/a	1000.0	REF1	sT	good	n/a	scalp EEG electrode (release label kept: 's' + 10-20 position), recorded against the same reference as the intracranial contacts
+sP8-REF1	EEG	uV	n/a	n/a	1000.0	REF1	sP	good	n/a	scalp EEG electrode (release label kept: 's' + 10-20 position), recorded against the same reference as the intracranial contacts
+sO2-REF1	EEG	uV	n/a	n/a	1000.0	REF1	sO	good	n/a	scalp EEG electrode (release label kept: 's' + 10-20 position), recorded against the same reference as the intracranial contacts
+sF3-REF1	EEG	uV	n/a	n/a	1000.0	REF1	sF	good	n/a	scalp EEG electrode (release label kept: 's' + 10-20 position), recorded against the same reference as the intracranial contacts
+sC3-REF1	EEG	uV	n/a	n/a	1000.0	REF1	sC	good	n/a	scalp EEG electrode (release label kept: 's' + 10-20 position), recorded against the same reference as the intracranial contacts
+sP3-REF1	EEG	uV	n/a	n/a	1000.0	REF1	sP	good	n/a	scalp EEG electrode (release label kept: 's' + 10-20 position), recorded against the same reference as the intracranial contacts
+sF4-REF1	EEG	uV	n/a	n/a	1000.0	REF1	sF	good	n/a	scalp EEG electrode (release label kept: 's' + 10-20 position), recorded against the same reference as the intracranial contacts
+sC4-REF1	EEG	uV	n/a	n/a	1000.0	REF1	sC	good	n/a	scalp EEG electrode (release label kept: 's' + 10-20 position), recorded against the same reference as the intracranial contacts
+sP4-REF1	EEG	uV	n/a	n/a	1000.0	REF1	sP	good	n/a	scalp EEG electrode (release label kept: 's' + 10-20 position), recorded against the same reference as the intracranial contacts
+sFZ-REF1	EEG	uV	n/a	n/a	1000.0	REF1	sFZ	good	n/a	scalp EEG electrode (release label kept: 's' + 10-20 position), recorded against the same reference as the intracranial contacts
+sCZ-REF1	EEG	uV	n/a	n/a	1000.0	REF1	sCZ	good	n/a	scalp EEG electrode (release label kept: 's' + 10-20 position), recorded against the same reference as the intracranial contacts
+sPZ-REF1	EEG	uV	n/a	n/a	1000.0	REF1	sPZ	good	n/a	scalp EEG electrode (release label kept: 's' + 10-20 position), recorded against the same reference as the intracranial contacts
+sT1-REF1	EEG	uV	n/a	n/a	1000.0	REF1	sT	good	n/a	scalp EEG electrode (release label kept: 's' + 10-20 position), recorded against the same reference as the intracranial contacts
+sT2-REF1	EEG	uV	n/a	n/a	1000.0	REF1	sT	good	n/a	scalp EEG electrode (release label kept: 's' + 10-20 position), recorded against the same reference as the intracranial contacts
+DC04()	TRIG	uV	n/a	n/a	1000.0	n/a	DC	bad	all samples are 0 in the release	DC input channel of the amplifier (auxiliary/trigger input, release label kept); flat (0) throughout this recording

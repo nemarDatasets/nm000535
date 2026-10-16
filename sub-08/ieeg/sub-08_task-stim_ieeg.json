@@ -14,10 +14,10 @@
   "RecordingDuration": 2934.068,
   "RecordingType": "continuous",
   "ECOGChannelCount": 0,
-  "SEEGChannelCount": 64,
+  "SEEGChannelCount": 26,
   "DBSChannelCount": 0,
   "EEGChannelCount": 0,
   "EMGChannelCount": 0,
-  "MiscChannelCount": 0,
+  "MiscChannelCount": 37,
   "TriggerChannelCount": 0
 }
