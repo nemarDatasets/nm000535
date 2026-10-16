@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Lurie-2022-human-10.1101/2022.02.28.482345",
-  "description": "Continuous intracranial EEG recordings from eight patients (approximately 5.87 hours) collected during network-targeted intracranial electrical stimulation, with hippocampal and control-region channels identified. The dataset supports analysis of how hippocampal evoked responses to stimulation vary with theta phase. It includes stimulation pulse and rest-period events along with the MATLAB analysis code from the associated article.",
-  "methods_description": "Continuous intracranial EEG was sampled at 1000 Hz (taken from the release analysis code). Channels are labelled as contact-reference pairs, with stimulation pulses marked as events and stimulation-free rest periods annotated. The stimulated contact trace is included as a MISC channel when it is not among the recorded channels. Data were converted from MATLAB files to BrainVision float32 format.",
+  "title": "Hippocampal responses to network-targeted intracranial stimulation: continuous iEEG of 8 patients (Lurie-2022-human-10.1101/2022.02.28.482345)",
+  "description": "Continuous intracranial EEG recordings from 8 patients (about 5.87 hours) with electrical stimulation delivered to network-targeted sites, used to study how hippocampal responses vary with theta phase. The dataset includes hippocampal and control-region channels, stimulation pulse events, and stimulation-free rest periods. It is a BIDS conversion of a Zenodo release, accompanied by the MATLAB analysis code of the associated article.",
+  "methods_description": "Per-channel continuous iEEG (sampling rate 1000 Hz, taken from the release code) was converted unchanged from MATLAB files to BrainVision float32. Stimulation pulses and authors-defined rest periods are encoded as events, and the stimulated-contact trace is included as a MISC channel.",
   "license": "CC-BY (Zenodo licence id 'cc-by', version not stated in the record)",
   "dataset_type": "raw",
   "authors": {
@@ -96,5 +96,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "e7d1d2e365edb6d7aa32859f9e5dc34d440a6860b1e6b60f99c972eb6543ba33"
+  "source_hash": "234b10752668d0ffa3c5b05eeeec053a9842f06b7018338d722c8bcc1e37b492"
 }
