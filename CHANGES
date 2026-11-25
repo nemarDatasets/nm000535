@@ -1,3 +1,7 @@
+1.0.2 2026-11-25
+  - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Hippocampal responses to network-targeted intracranial stimulation: continuous iEEG of 8 patients'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
+  - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
+
 1.0.1 2026-10-16
   - channels.tsv: non-intracranial channels no longer typed SEEG: sub-01 scalp EEG (21) -> EEG and DC04() -> TRIG (all zeros, bad);
     sub-07 unlabelled40-48 -> MISC and REF3 -> REF; sub-08 empty1-37 -> MISC (bad) and REF1 -> REF. Counts in ieeg.json updated.

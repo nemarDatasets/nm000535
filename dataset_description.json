@@ -1,5 +1,5 @@
 {
-  "Name": "Hippocampal responses to network-targeted intracranial stimulation: continuous iEEG of 8 patients (Lurie-2022-human-10.1101/2022.02.28.482345)",
+  "Name": "Hippocampal responses to network-targeted intracranial stimulation: continuous iEEG of 8 patients",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY (Zenodo licence id 'cc-by', version not stated in the record)",
@@ -38,5 +38,5 @@
   "EthicsApprovals": [
     "n/a: not stated in the Zenodo record; see the associated article"
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }

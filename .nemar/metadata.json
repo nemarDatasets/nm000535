@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Hippocampal responses to network-targeted intracranial stimulation: continuous iEEG of 8 patients (Lurie-2022-human-10.1101/2022.02.28.482345)",
+  "title": "Hippocampal responses to network-targeted intracranial stimulation: continuous iEEG of 8 patients",
   "description": "Continuous intracranial EEG recordings (about 5.87 hours) from 8 patients undergoing network-targeted electrical stimulation, used to examine how hippocampal responses to stimulation vary with theta phase. The dataset includes stimulation pulse times, stimulation-free rest periods, and hippocampal and control-region channel annotations. It is a BIDS conversion of a Zenodo release that also contains the MATLAB analysis code.",
   "methods_description": "Continuous iEEG was sampled at 1000 Hz, with one vector per channel. Intracranial contacts are assumed to be SEEG, and a subset of subjects also have scalp EEG channels. Stimulation pulses and authors' defined rest periods are encoded as events. The original MAT data were written unchanged as BrainVision float32.",
   "license": "CC-BY (Zenodo licence id 'cc-by', version not stated in the record)",
