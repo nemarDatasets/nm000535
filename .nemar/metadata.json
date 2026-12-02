@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Hippocampal responses to network-targeted intracranial stimulation: continuous iEEG of 8 patients",
-  "description": "Continuous intracranial EEG recordings from 8 patients (5.87 hours in total) with electrical stimulation targeted at hippocampal network sites. The dataset supports analysis of how hippocampal evoked responses to network-targeted stimulation vary with theta phase. It includes per-channel continuous signals, stimulation pulse events, stimulation-free rest periods, and the MATLAB analysis code.",
-  "methods_description": "Continuous iEEG was sampled at 1000 Hz, with hippocampal and amygdala contacts analysed. Stimulation pulses and the authors' stimulation-free rest periods are annotated as events. The original MAT files were converted unchanged to BrainVision float32.",
+  "title": "Hippocampal responses to network-targeted intracranial stimulation (Zenodo 7294929)",
+  "description": "Continuous intracranial EEG recordings (5.87 h) from 8 patients, collected during network-targeted intracranial electrical stimulation, with a focus on hippocampal responses. The dataset is a BIDS conversion of a Zenodo release and includes stimulation pulse and rest-period events, along with the MATLAB analysis code of the associated article. It supports analysis of how hippocampal evoked responses vary with theta phase.",
+  "methods_description": "Continuous intracranial EEG was recorded at 1000 Hz from hippocampal, amygdala and control-region contacts, and from scalp electrodes in one subject. Stimulation pulses and authors-defined stimulation-free rest periods are provided as events. Raw vectors were written unchanged as BrainVision float32.",
   "license": "CC-BY (Zenodo licence id 'cc-by', version not stated in the record)",
   "dataset_type": "raw",
   "authors": {
@@ -96,5 +96,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "451555f2e51c4fc5ec134176d683fb6cf20165fef69977229160ddf8839a10d8"
+  "source_hash": "f315f1d7b651504dfdd5f7d9b6e84944ed9b4f2978364316e9a2269650cfd359"
 }
