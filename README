@@ -29,3 +29,16 @@ Continuous intracranial EEG of 8 patients (5.87 h) released on Zenodo by Sarah M
 
 ## Provenance
 Converted by the ieeg-nemar-20261005 campaign (convert_20261014, slice 3) with `code/cv3_conv_lit186.py`.
+
+## Citation and contact
+
+Sarah M Lurie, James E Kragel, Stephan U Schuele, Joel L Voss. "Hippocampal responses to network-targeted intracranial stimulation (Zenodo 7294929)". https://zenodo.org/records/7294929. This deposit is a signal-identical BIDS conversion of that release.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY (Zenodo licence id 'cc-by', version not stated in the record). Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: n/a: not stated in the Zenodo record; see the associated article.
+
+## At a glance
+
+- 8 participant(s); task(s): stim (conversion is signal-identical; details in Conversion below).

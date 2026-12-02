@@ -1,5 +1,5 @@
 {
-  "Name": "Hippocampal responses to network-targeted intracranial stimulation: continuous iEEG of 8 patients",
+  "Name": "Hippocampal responses to network-targeted intracranial stimulation (Zenodo 7294929)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY (Zenodo licence id 'cc-by', version not stated in the record)",
@@ -24,7 +24,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5281/zenodo.7294929",
+      "DOI": "10.5281/zenodo.7294929",
       "URL": "https://zenodo.org/records/7294929",
       "Version": "Zenodo version 2.0 (2022-03-02)"
     }
@@ -38,5 +38,5 @@
   "EthicsApprovals": [
     "n/a: not stated in the Zenodo record; see the associated article"
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }
