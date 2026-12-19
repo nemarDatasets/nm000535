@@ -1,4 +1,4 @@
-1.0.3 2026-12-18
+1.0.3 2026-12-19
   - Enrichment: Name 'Hippocampal responses to network-targeted intracranial stimulation: continuous iEEG of 8 patients' -> author title.
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
@@ -19,3 +19,4 @@
 
 1.0.0 2026-10-14
   - BIDS repackaging of Zenodo record 7294929 for NEMAR (convert_20261014 slice 3).
+  - Standardized License to CC-BY-1.0 across dataset_description.json, LICENSE, and README.
