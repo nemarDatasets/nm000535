@@ -2,9 +2,9 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Hippocampal responses to network-targeted intracranial stimulation (Zenodo 7294929)",
-  "description": "Continuous intracranial EEG recordings from 8 patients (about 5.87 hours) with electrical stimulation delivered to network-targeted sites, used to study hippocampal responses and their dependence on theta phase. The dataset is a signal-identical BIDS conversion of a Zenodo release, including stimulation pulse events, rest periods, and the original MATLAB analysis code.",
-  "methods_description": "Intracranial EEG was recorded continuously at 1000 Hz from hippocampal, amygdala and other contacts, with scalp EEG in one subject. Stimulation pulses and stimulation-free rest periods are annotated as events. Original MAT files were written unchanged as BrainVision float32.",
-  "license": "CC-BY (Zenodo licence id 'cc-by', version not stated in the record)",
+  "description": "Continuous intracranial EEG recordings from 8 patients (5.87 hours in total) collected during network-targeted electrical stimulation of the hippocampus. The dataset supports analysis of how hippocampal evoked responses vary with theta phase. It is a BIDS conversion of a Zenodo release and includes stimulation pulse events, rest periods, and the MATLAB analysis code from the associated article.",
+  "methods_description": "Continuous intracranial EEG (hippocampal and amygdala contacts, with scalp EEG in one subject) was sampled at 1000 Hz. Stimulation pulses and stimulation-free rest periods are annotated as events. The original MATLAB data were written unchanged as BrainVision float32.",
+  "license": "CC-BY-1.0",
   "dataset_type": "raw",
   "authors": {
     "Sarah M Lurie": {
@@ -96,5 +96,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "0f87b0a98f8be060b90796e95144c6c1e73f1bcc587248070b4ad314b742362d"
+  "source_hash": "6296a6583d20a7c172f7ea2b48607cc336b8a5823d2906b8ed9bd3a035bc5e67"
 }
