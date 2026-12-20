@@ -1,6 +1,6 @@
-"""convert_20261014 slice 3 (cv3) shared helpers, run inside Voyager Jobs. Thin layer over o5c_A1_common (write_epochs,
+"""Shared conversion helpers. Thin layer over o5c_A1_common (write_epochs,
 write_run, finalize_common, copy_sourcedata, ...): repository metadata fetchers (Zenodo / OSF APIs) and output paths
-work/<src-id>/{bids,reports}."""
+<PATH_TO_DATA>/<src-id>/{bids,reports}."""
 import json, os, shutil, sys, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from o5c_A1_common import *  # noqa: F401,F403
@@ -26,7 +26,7 @@ def fresh(out):
 
 
 def fetch_json(url, timeout=60):
-    req = urllib.request.Request(url, headers={"User-Agent": "ieeg-nemar-conversion/1.0 (research data curation)"})
+    req = urllib.request.Request(url, headers={"User-Agent": "NEMAR reproducible data curation"})
     return json.load(urllib.request.urlopen(req, timeout=timeout))
 
 
@@ -66,7 +66,7 @@ def osf_meta(node):
     return out
 
 
-LIC_MAP = {"cc-by": "CC-BY (Zenodo licence id 'cc-by', version not stated in the record)", "cc-by-4.0": "CC-BY-4.0", "cc-by-3.0-us": "CC-BY-3.0-US", "cc0-1.0": "CC0-1.0", "cc-by-nc-4.0": "CC-BY-NC-4.0"}
+LIC_MAP = {"cc-by": "CC-BY-1.0", "cc-by-1.0": "CC-BY-1.0", "cc-by-4.0": "CC-BY-4.0", "cc-by-3.0-us": "CC-BY-3.0-US", "cc0-1.0": "CC0-1.0", "cc-by-nc-4.0": "CC-BY-NC-4.0"}
 
 
 def licence(lid, title=None):

@@ -49,7 +49,7 @@ figure();
 xlim([0 5]); xticks([1 2 3 4]); xlabel('Stim. order quartile');
 ylabel('Rao spacing metric')
 box off; set(gcf,'Position', [100 100 300 200]);
-saveas(gcf,'D:\Desktop\quartileRao.png');
+saveas(gcf,'quartileRao.png');
 
 meandir=[]; idx=[];
 for e=1:length(quart_raoU)

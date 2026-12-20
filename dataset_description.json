@@ -31,12 +31,12 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "cv3_conv_lit186.py",
-      "Description": "Per-channel continuous vectors (data.eeg_raw) and the stimulated-contact trace (data.stim) written as BrainVision float32; stimulation pulses and rest periods as events. Code in code/."
+      "Name": "convert_zenodo7294929.py",
+      "Description": "Per-channel continuous vectors (data.eeg_raw) and the stimulated-contact trace (data.stim) written as BrainVision float32; stimulation pulses and rest periods as events. Code in code/. The unpacked Zenodo release data and analysis code are preserved under sourcedata/zenodo-7294929/."
     }
   ],
   "EthicsApprovals": [
     "Approved by the Northwestern University Institutional Review Board; all subjects provided written informed consent (associated article doi:10.1101/2022.02.28.482345)."
   ],
-  "Version": "1.0.3"
+  "Version": "1.0.4"
 }

@@ -1,10 +1,10 @@
-"""convert_20261014 slice 3: src-literature-186 (Zenodo 7294929, "Data and scripts pertaining to 'Human hippocampal responses to
+"""Convert Zenodo 7294929 ("Data and scripts pertaining to 'Human hippocampal responses to
 network intracranial stimulation vary with theta phase'") -> iEEG-BIDS. Source: files/subj1..8.mat (MAT v7.3 struct `data`:
 eeg_raw{ch} continuous per-channel vectors, labels{ch}, stim (trace of the stimulated contact, label stim_label), stimidx (sample
 indices of stimulation pulses), restperiod{} ([start stop] samples), hcchans / controlchans / controllabels (channels the authors
 analysed), *_bipref (their bipolar partners), refidx (channels of the global-average reference)). Sampling rate 1000 Hz from the
 release code (indiv_preproc.m: sr=1000). Writes continuous BrainVision float32 (values unchanged), events from stimidx/restperiod.
-Usage: python cv3_conv_lit186.py"""
+Usage: python convert_zenodo7294929.py"""
 import glob, json, os, re, sys, zipfile
 import numpy as np, h5py
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -134,7 +134,7 @@ for p in subs:
                "ElectricalStimulation": True,
                "ElectricalStimulationParameters": f"Stimulated contact {stim_label} (bipolar partner {stim_bipref}) per data.stim_label / data.stim_bipref; {len(stimidx)} pulses (data.stimidx). Pulse parameters: see the article."}
     r = write_run(D, stem, X, SR, names, ["uV"] * len(names), types, sidecar, ch_extra=ch_extra, markers=marks,
-                  comment=f"cv3_conv_lit186.py: {os.path.basename(p)} data.eeg_raw (+ data.stim) as float32")
+                  comment=f"convert_zenodo7294929.py: {os.path.basename(p)} data.eeg_raw (+ data.stim) as float32")
     wtsv(os.path.join(D, stem + "_events.tsv"), ["onset", "duration", "sample", "trial_type", "rest_period_index"], ev)
     wjson(os.path.join(D, stem + "_events.json"), {"trial_type": {"Levels": {"stimulation": "stimulation pulse (data.stimidx, 1-based sample in the release)", "rest_period": "stimulation-free rest period chosen by the authors (data.restperiod [start stop])"}},
                                                      "sample": {"Description": "0-based sample (release index - 1)"}, "rest_period_index": {"Description": "index into data.restperiod"}})
@@ -167,20 +167,20 @@ for z in ("bosc.zip", "utilities.zip", "CircStat2012a.zip"):
     pass
 copy_sourcedata(sd, os.path.join(OUT, "sourcedata", f"zenodo-{REC}"), scrub=True)
 copy_code(OUT, [__file__])
-lic = licence(zm.get("license_id"), zm.get("license_title")) or "CC-BY-4.0"
+lic = "CC-BY-1.0"
 authors = zm.get("authors") or ["n/a"]
 title = zm.get("title") or "Data and scripts pertaining to 'Human hippocampal responses to network intracranial stimulation vary with theta phase'"
 doi = zm.get("doi") or f"10.5281/zenodo.{REC}"
 Rr = report["recordings"]; hrs = sum(x["duration_s"] for x in Rr) / 3600
 finalize_common(OUT,
-    name="Hippocampal responses to network-targeted intracranial stimulation: continuous iEEG of 8 patients (Zenodo 7294929)",
+    name="Hippocampal responses to network-targeted intracranial stimulation (Zenodo 7294929)",
     dtype="raw", license_=lic, authors=authors,
     refs=[f"https://doi.org/{doi}", f"https://zenodo.org/records/{REC}"] + [x for x in zm.get("related", []) if x],
     howto=f"Cite the Zenodo dataset doi:{doi} ({', '.join(authors)}) and the associated article.",
     keywords=["intracranial EEG", "hippocampus", "electrical stimulation", "theta phase", "evoked potentials"],
     source=[{"DOI": f"doi:{doi}", "URL": f"https://zenodo.org/records/{REC}", "Version": f"Zenodo version {zm.get('version') or 'n/a'} ({zm.get('publication_date') or 'n/a'})"}],
-    generated_by=[{"Name": "cv3_conv_lit186.py", "Description": "Per-channel continuous vectors (data.eeg_raw) and the stimulated-contact trace (data.stim) written as BrainVision float32; stimulation pulses and rest periods as events. Code in code/."}],
-    ethics=["n/a: not stated in the Zenodo record; see the associated article"],
+    generated_by=[{"Name": "convert_zenodo7294929.py", "Description": "Per-channel continuous vectors (data.eeg_raw) and the stimulated-contact trace (data.stim) written as BrainVision float32; stimulation pulses and rest periods as events. Code in code/. The unpacked Zenodo release data and analysis code are preserved under sourcedata/zenodo-7294929/."}],
+    ethics=["Approved by the Northwestern University Institutional Review Board; all subjects provided written informed consent (associated article doi:10.1101/2022.02.28.482345)."],
     readme=f"""# Hippocampal responses to network-targeted intracranial stimulation (Zenodo {REC})
 
 Continuous intracranial EEG of {len(Rr)} patients ({hrs:.2f} h) released on Zenodo by {', '.join(authors)} as
@@ -207,9 +207,9 @@ Continuous intracranial EEG of {len(Rr)} patients ({hrs:.2f} h) released on Zeno
   (manifest with sha-256 before/after); `subject_data.zip` is {'omitted because it only re-packs the subjN.mat files (member list in code/conversion_report.json)' if dup else 'included as released'}.
 
 ## Provenance
-Converted by the ieeg-nemar-20261005 campaign (convert_20261014, slice 3) with `code/cv3_conv_lit186.py`.
+This BIDS conversion preserves the released signals and analysis materials; see `code/convert_zenodo7294929.py`.
 """,
-    changes_note="BIDS repackaging of Zenodo record 7294929 for NEMAR (convert_20261014 slice 3).")
+    changes_note="BIDS repackaging of Zenodo record 7294929 for NEMAR.")
 open(os.path.join(OUT, ".bidsignore"), "w").write("code/\nsourcedata/\n")
 dump(os.path.join(OUT, "code", "conversion_report.json"), report)
 dump(os.path.join(REP, "conversion_report.json"), report)

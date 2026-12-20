@@ -1,4 +1,4 @@
-"""Shared helpers for batch-3 W10 (wave 3) conversions, run inside Voyager Jobs. Builds on b3w3_common.
+"""Shared helpers for reproducible W10 conversions. Builds on b3w3_common.
 write_run(): one continuous recording -> BrainVision (IEEE float32, MULTIPLEXED) + channels.tsv + ieeg.json + vmrk markers,
 with a read-back check through MNE. mat_strings(): every string stored in a .mat (scipy / h5py) for the privacy review."""
 import json, os, re, sys
