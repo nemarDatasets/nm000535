@@ -1,21 +1,21 @@
-1.0.4\t2026-12-20
+1.0.4	2026-12-20
   - Added the official byte-exact CC-BY-1.0 LICENSE.
   - Updated README and dataset metadata with verified ethics, channel-count, recording, and directory-layout parity.
   - Preserved the unpacked sourcedata/zenodo-7294929 subject_data/, bosc/, and utilities/ directories and verified/coarsened MAT-header dates.
   - Fixed timecourseAnalysis.m to use the relative output path quartileRao.png.
   - Sanitized code/ paths and internal provenance labels; renamed the converter to convert_zenodo7294929.py.
 
-1.0.3\t2026-12-19
+1.0.3	2026-12-19
   - Enriched dataset metadata with the author title, source DOI, README citation, license, ethics, and inventory summaries.
   - Bumped dataset Version from 1.0.2 to 1.0.3.
 
-1.0.2\t2026-11-25
+1.0.2	2026-11-25
   - Replaced the citation-slug dataset_description.json Name with a concise human-readable title; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
   - Synchronized dataset metadata title and bumped dataset Version/CHANGES for BIDS validation.
 
-1.0.1\t2026-10-16
+1.0.1	2026-10-16
   - Corrected non-intracranial channel types in channels.tsv and updated ieeg.json counts for sub-01, sub-07, and sub-08.
   - Removed non-electrode rows from electrodes.tsv and documented the channel-type corrections in README.
 
-1.0.0\t2026-10-14
+1.0.0	2026-10-14
   - BIDS repackaging of Zenodo record 7294929 for NEMAR.
