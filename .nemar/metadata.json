@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Hippocampal responses to network-targeted intracranial stimulation (Zenodo 7294929)",
-  "description": "Continuous intracranial EEG recordings from 8 patients (5.87 hours in total) collected during network-targeted electrical stimulation of the hippocampus. The dataset supports analysis of how hippocampal evoked responses vary with theta phase. It is a BIDS conversion of a Zenodo release and includes stimulation pulse events, rest periods, and the MATLAB analysis code from the associated article.",
-  "methods_description": "Continuous intracranial EEG (hippocampal and amygdala contacts, with scalp EEG in one subject) was sampled at 1000 Hz. Stimulation pulses and stimulation-free rest periods are annotated as events. The original MATLAB data were written unchanged as BrainVision float32.",
+  "description": "Continuous intracranial EEG (stereo-EEG) recordings from 8 participants undergoing network-targeted intracranial electrical stimulation, released with MATLAB analysis code. The data support analysis of how human hippocampal evoked responses to network stimulation vary with theta phase. Recordings are sampled at 1000 Hz and include stimulation pulse and rest-period events, totaling about 5.87 hours.",
+  "methods_description": "Continuous intracranial EEG (mostly SEEG contacts) was recorded at 1000 Hz during network-targeted electrical stimulation, with the stimulated-contact trace and stimulation/rest events stored alongside the data. Recordings were converted to BrainVision float32 format in BIDS. Participants gave written informed consent under Northwestern University IRB approval.",
   "license": "CC-BY-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,6 +36,9 @@
   "keywords": [
     {
       "term": "intracranial EEG"
+    },
+    {
+      "term": "stereo-EEG"
     },
     {
       "term": "Hippocampus",
@@ -82,7 +85,7 @@
     "ieeg"
   ],
   "sizes": [
-    "21.12 GB (27 files)"
+    "24.32 GB (28 files)"
   ],
   "formats": [
     ".eeg",
@@ -93,8 +96,7 @@
     ".tsv",
     ".vhdr",
     ".vmrk",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "6296a6583d20a7c172f7ea2b48607cc336b8a5823d2906b8ed9bd3a035bc5e67"
+  "source_hash": "e4946552fca9f6eac4d3f034835b21503026f9dde14712b44fdc5c1dbb8b50c4"
 }
