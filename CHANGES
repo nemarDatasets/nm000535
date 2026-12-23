@@ -1,3 +1,8 @@
+1.0.5	2026-12-23
+  - EthicsApprovals is now the exact sentence of the published article (doi:10.7554/eLife.78395); README Ethics and Source sections added.
+  - participants.tsv: removed the release file-name column.
+  - LICENSE (official CC-BY-1.0 text) and .gitattributes added.
+
 1.0.4	2026-12-20
   - Added the official byte-exact CC-BY-1.0 LICENSE.
   - Updated README and dataset metadata with verified ethics, channel-count, recording, and directory-layout parity.

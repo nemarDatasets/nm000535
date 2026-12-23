@@ -4,7 +4,7 @@ Continuous intracranial EEG from 8 participants, released with the MATLAB analys
 
 ## Content
 
-- `sub-NN/ieeg/sub-NN_task-stim_ieeg.*` contains each released `subjN.mat` continuous signal as BrainVision float32, with stimulation and rest-period events. Sampling rate is 1000 Hz; units are microvolts as documented by the release conversion context.
+- `sub-NN/ieeg/sub-NN_task-stim_ieeg.*` contains each released `subjN.mat` continuous signal as BrainVision float32, with stimulation and rest-period events. Sampling rate is 1000 Hz; the release does not state the unit, so microvolts are assumed (consistent with the artefact threshold in `indiv_preproc.m`).
 - Channel labels and channel types are documented in each `channels.tsv`; electrode coordinates are unavailable and represented as `n/a` in `electrodes.tsv`.
 - No age or sex values are released.
 
@@ -58,11 +58,19 @@ sub-01/ ... sub-08/
   ieeg/*_space-Other_*.{json,tsv}
 ```
 
-## Citation and ethics
+## Source
 
-Please cite the Zenodo dataset doi:10.5281/zenodo.7294929 and the associated article doi:10.1101/2022.02.28.482345.
+Zenodo record https://zenodo.org/records/7294929 (doi:10.5281/zenodo.7294929, version 2.0, 2022-03-02).
 
-The study was approved by the Northwestern University Institutional Review Board; all subjects provided written informed consent (associated article doi:10.1101/2022.02.28.482345).
+Please cite the Zenodo dataset and the associated article: preprint doi:10.1101/2022.02.28.482345, published in eLife (https://doi.org/10.7554/eLife.78395).
+
+## Ethics
+
+The published article (Lurie et al. 2022, eLife, doi:10.7554/eLife.78395) states:
+
+> Study protocols were approved by the Northwestern University Institutional Review Board (STU00210599).
+
+It also reports that all subjects provided written informed consent prior to participation.
 
 ## License
 
