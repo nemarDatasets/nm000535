@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Hippocampal responses to network-targeted intracranial stimulation (Zenodo 7294929)",
-  "description": "Continuous intracranial EEG (stereo-EEG) recordings from 8 participants undergoing network-targeted intracranial electrical stimulation, released with MATLAB analysis code. The data support analysis of how human hippocampal evoked responses to network stimulation vary with theta phase. Recordings are sampled at 1000 Hz and include stimulation pulse and rest-period events, totaling about 5.87 hours.",
-  "methods_description": "Continuous intracranial EEG (mostly SEEG contacts) was recorded at 1000 Hz during network-targeted electrical stimulation, with the stimulated-contact trace and stimulation/rest events stored alongside the data. Recordings were converted to BrainVision float32 format in BIDS. Participants gave written informed consent under Northwestern University IRB approval.",
+  "description": "Continuous intracranial EEG (stereo-EEG) recordings from 8 participants undergoing clinical monitoring, collected during network-targeted electrical stimulation of the hippocampus. The dataset is released with MATLAB analysis code and supports investigation of how hippocampal evoked responses vary with theta phase at the time of stimulation. Recordings are sampled at 1000 Hz and include stimulation and rest-period events.",
+  "methods_description": "Continuous SEEG/EEG signals sampled at 1000 Hz were recorded from 8 participants during intracranial electrical stimulation. Stimulation pulses and rest periods are annotated as events. Data are converted to BrainVision float32 format following BIDS iEEG.",
   "license": "CC-BY-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -77,6 +77,11 @@
       "identifier": "https://nemar.org/dataset/nm000535",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.7554/eLife.78395",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -98,5 +103,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e4946552fca9f6eac4d3f034835b21503026f9dde14712b44fdc5c1dbb8b50c4"
+  "source_hash": "67f11018f56eb5f4971ce53f94b7bd918449fadc7c612b569f59eb1a3d32eff4"
 }
