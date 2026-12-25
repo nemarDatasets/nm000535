@@ -1,7 +1,7 @@
 {
   "Name": "Hippocampal responses to network-targeted intracranial stimulation (Zenodo 7294929)",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-1.0",
   "Authors": [
     "Sarah M Lurie",
@@ -32,12 +32,16 @@
   ],
   "GeneratedBy": [
     {
+      "Name": "Authors' preprocessing",
+      "Description": "Downsampling to 1 kHz from the 20 or 32 kHz acquisition, by the original authors (doi:10.7554/eLife.78395)."
+    },
+    {
       "Name": "convert_zenodo7294929.py",
-      "Description": "Per-channel continuous vectors (data.eeg_raw) and the stimulated-contact trace (data.stim) written as BrainVision float32; stimulation pulses and rest periods as events. Code in code/. The unpacked Zenodo release data and analysis code are preserved under sourcedata/zenodo-7294929/."
+      "Description": "Per-channel continuous vectors (data.eeg_raw) written as BrainVision float32; stimulation pulses and rest periods as events. Code in code/."
     }
   ],
   "EthicsApprovals": [
     "Study protocols were approved by the Northwestern University Institutional Review Board (STU00210599)."
   ],
-  "Version": "1.0.5"
+  "Version": "1.0.6"
 }

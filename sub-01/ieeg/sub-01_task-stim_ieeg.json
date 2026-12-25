@@ -3,13 +3,21 @@
   "TaskDescription": "Intracranial single-pulse stimulation of a network-targeted contact while recording from hippocampus and other contacts; stimulation-free rest periods marked by the authors (data.restperiod). See the article and Zenodo record.",
   "Instructions": "n/a",
   "PowerLineFrequency": 60,
-  "SoftwareFilters": "n/a",
-  "HardwareFilters": "n/a",
-  "Manufacturer": "n/a",
+  "SoftwareFilters": {
+    "Downsampling": {
+      "Description": "Downsampled by the authors to 1 kHz from an acquisition rate of 20 or 32 kHz (doi:10.7554/eLife.78395)"
+    }
+  },
+  "HardwareFilters": {
+    "BandPass": {
+      "Description": "Digital FIR band-pass 0.1 to 5000 Hz applied at recording, as stated in the article (doi:10.7554/eLife.78395)"
+    }
+  },
+  "Manufacturer": "Neuralynx",
   "iEEGReference": "Channel labels carry the recording reference as released (e.g. 'C10-REF1' = contact C10 referenced to REF1); values as released in data.eeg_raw (the authors re-reference to a global average or bipolar montage only in their analysis code)",
   "iEEGPlacementScheme": "Clinical intracranial electrodes for epilepsy monitoring; hippocampal and control-region (amygdala / prefrontal) channels as listed by the authors",
   "ElectricalStimulation": true,
-  "ElectricalStimulationParameters": "Stimulated contact C10-REF1 (bipolar partner C11-REF1) per data.stim_label / data.stim_bipref; 241 pulses (data.stimidx). Pulse parameters: see the article.",
+  "ElectricalStimulationParameters": "Stimulated contact C10-REF1 (bipolar partner C11-REF1) per data.stim_label / data.stim_bipref; 241 pulses (data.stimidx). Constant-current symmetric biphasic square wave, 5 mA, 0.6 ms total duration (doi:10.7554/eLife.78395).",
   "SamplingFrequency": 1000.0,
   "RecordingDuration": 784.0,
   "RecordingType": "continuous",
@@ -19,5 +27,6 @@
   "EEGChannelCount": 21,
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
-  "TriggerChannelCount": 1
+  "TriggerChannelCount": 1,
+  "ManufacturersModelName": "ATLAS"
 }

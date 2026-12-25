@@ -1,3 +1,9 @@
+1.0.6	2026-12-25
+  - DatasetType is now derivative: the authors downsampled the signals to 1 kHz before release.
+  - README: replaced the sourcedata/ inventory with a scope section, because the original source files are no longer in this copy.
+  - ieeg.json: added the recording system, filters and stimulation parameters stated in the article.
+  - GeneratedBy no longer says that the separate data.stim trace was written; README explains it.
+
 1.0.5	2026-12-23
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - EthicsApprovals is now the exact sentence of the published article (doi:10.7554/eLife.78395); README Ethics and Source sections added.
