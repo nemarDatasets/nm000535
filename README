@@ -1,5 +1,7 @@
 # Hippocampal responses to network-targeted intracranial stimulation (Zenodo 7294929)
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 Continuous intracranial EEG from 8 participants, released with the MATLAB analysis code for “Human hippocampal responses to network intracranial stimulation vary with theta phase” by Sarah M Lurie, James E Kragel, Stephan U Schuele, and Joel L Voss. The source record is Zenodo service key `zenodo:7294929` (doi:10.5281/zenodo.7294929). This deposit is licensed CC-BY-1.0 (CC BY 1.0).
 
 ## Content

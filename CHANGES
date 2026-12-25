@@ -1,4 +1,5 @@
 1.0.5	2026-12-23
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - EthicsApprovals is now the exact sentence of the published article (doi:10.7554/eLife.78395); README Ethics and Source sections added.
   - participants.tsv: removed the release file-name column.
   - LICENSE (official CC-BY-1.0 text) and .gitattributes added.
