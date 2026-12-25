@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Hippocampal responses to network-targeted intracranial stimulation (Zenodo 7294929)",
-  "description": "Continuous intracranial EEG (stereo-EEG) recordings from 8 participants undergoing clinical monitoring, collected during network-targeted electrical stimulation of the hippocampus. The dataset is released with MATLAB analysis code and supports investigation of how hippocampal evoked responses vary with theta phase at the time of stimulation. Recordings are sampled at 1000 Hz and include stimulation and rest-period events.",
-  "methods_description": "Continuous SEEG/EEG signals sampled at 1000 Hz were recorded from 8 participants during intracranial electrical stimulation. Stimulation pulses and rest periods are annotated as events. Data are converted to BrainVision float32 format following BIDS iEEG.",
+  "description": "Continuous intracranial EEG (stereo-EEG) recordings from 8 participants undergoing network-targeted intracranial electrical stimulation, released with MATLAB analysis code. The data support analyses of how human hippocampal evoked responses to stimulation vary with theta phase. Recordings are sampled at 1000 Hz and include stimulation and rest-period events, totaling about 5.87 hours.",
+  "methods_description": "Continuous intracranial EEG (SEEG) was recorded at 1000 Hz from patients with implanted electrodes during network-targeted intracranial stimulation. The stimulated-contact trace is stored alongside the per-channel signals, and stimulation pulses and rest periods are encoded as events. The study protocol was approved by the Northwestern University IRB, and all participants gave written informed consent.",
   "license": "CC-BY-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -90,18 +90,16 @@
     "ieeg"
   ],
   "sizes": [
-    "24.32 GB (28 files)"
+    "10.84 GB (19 files)"
   ],
   "formats": [
     ".eeg",
     ".json",
-    ".m",
-    ".mat",
     ".py",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "67f11018f56eb5f4971ce53f94b7bd918449fadc7c612b569f59eb1a3d32eff4"
+  "source_hash": "2ea82210ed8a71fb9a22ff01b06e35c81bc12e514ee5a8051848a4595a639365"
 }
