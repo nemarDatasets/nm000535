@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Hippocampal responses to network-targeted intracranial stimulation (Zenodo 7294929)",
-  "description": "Continuous intracranial EEG (stereo-EEG) recordings from 8 participants undergoing network-targeted intracranial electrical stimulation, released with MATLAB analysis code. The data support analyses of how human hippocampal evoked responses to stimulation vary with theta phase. Recordings are sampled at 1000 Hz and include stimulation and rest-period events, totaling about 5.87 hours.",
-  "methods_description": "Continuous intracranial EEG (SEEG) was recorded at 1000 Hz from patients with implanted electrodes during network-targeted intracranial stimulation. The stimulated-contact trace is stored alongside the per-channel signals, and stimulation pulses and rest periods are encoded as events. The study protocol was approved by the Northwestern University IRB, and all participants gave written informed consent.",
+  "description": "Continuous intracranial EEG (stereo-EEG) recordings from 8 participants receiving single-pulse electrical stimulation targeted to hippocampal network sites. Signals were downsampled to 1000 Hz from 20 or 32 kHz acquisition and converted to BIDS BrainVision format, with stimulation pulses and rest periods annotated as events. The data support analysis of how human hippocampal responses to network stimulation vary with theta phase.",
+  "methods_description": "Recordings used a Neuralynx ATLAS system with a scalp electrode reference and ground. Stimulation was a constant-current symmetric biphasic square wave (5 mA, 0.6 ms). Participants had no task and rested freely. Original signals were acquired at 20 or 32 kHz and downsampled to 1 kHz by the original authors.",
   "license": "CC-BY-1.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Sarah M Lurie": {
       "orcid": "0000-0003-2986-688X",
@@ -66,7 +66,7 @@
     {
       "identifier": "10.1101/2022.02.28.482345",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000535",
@@ -101,5 +101,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "2ea82210ed8a71fb9a22ff01b06e35c81bc12e514ee5a8051848a4595a639365"
+  "source_hash": "75467d045d4980876e8bcdd65a6d9930d0b97010cedcc4d052edb6c25675a60a"
 }
