@@ -48,6 +48,8 @@ code/
   b3w3_common.py
   b3w10_common.py
   conversion_report.json
+derivatives/neuralreport/
+  report.html, summary.json, README.md, dataset_description.json
 sub-01/ ... sub-08/
   sub-NN_scans.tsv
   ieeg/*_task-stim_*.{eeg,vhdr,vmrk,json,tsv}

@@ -1,3 +1,6 @@
+1.0.7	2026-12-25
+  - Added the signal quality report under derivatives/neuralreport/. No recording, channel or event file changed.
+
 1.0.6	2026-12-25
   - DatasetType is now derivative: the authors downsampled the signals to 1 kHz before release.
   - README: replaced the sourcedata/ inventory with a scope section, because the original source files are no longer in this copy.
