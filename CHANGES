@@ -16,7 +16,7 @@
 1.0.4	2026-12-20
   - Added the official byte-exact CC-BY-1.0 LICENSE.
   - Updated README and dataset metadata with verified ethics, channel-count, recording, and directory-layout parity.
-  - Preserved the unpacked sourcedata/zenodo-7294929 subject_data/, bosc/, and utilities/ directories and verified/coarsened MAT-header dates.
+  - Preserved the unpacked subject_data/, bosc/, and utilities/ directories of the Zenodo release (since removed from this copy) and verified/coarsened MAT-header dates.
   - Fixed timecourseAnalysis.m to use the relative output path quartileRao.png.
   - Sanitized code/ paths and internal provenance labels; renamed the converter to convert_zenodo7294929.py.
 
