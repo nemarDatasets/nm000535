@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Hippocampal responses to network-targeted intracranial stimulation (Zenodo 7294929)",
-  "description": "Continuous intracranial EEG (stereo-EEG) recordings from 8 participants receiving single-pulse electrical stimulation targeted to hippocampal network sites. Signals were downsampled to 1000 Hz from 20 or 32 kHz acquisition and converted to BIDS BrainVision format, with stimulation pulses and rest periods annotated as events. The data support analysis of how human hippocampal responses to network stimulation vary with theta phase.",
-  "methods_description": "Recordings used a Neuralynx ATLAS system with a scalp electrode reference and ground. Stimulation was a constant-current symmetric biphasic square wave (5 mA, 0.6 ms). Participants had no task and rested freely. Original signals were acquired at 20 or 32 kHz and downsampled to 1 kHz by the original authors.",
+  "description": "A BIDS derivative of continuous intracranial EEG (stereo-EEG) recordings from 8 participants who received network-targeted intracranial electrical stimulation, originally released on Zenodo. Signals were downsampled by the original authors to 1000 Hz from 20 or 32 kHz acquisition and converted to BrainVision format with stimulation pulses and rest periods as events. The data support analysis of how hippocampal evoked responses to network stimulation vary with theta phase.",
+  "methods_description": "Recordings used a Neuralynx ATLAS system with a scalp electrode reference and ground. Stimulation was a constant-current symmetric biphasic square wave (5 mA, 0.6 ms). Participants had no task and were free to rest. Signals are the raw per-channel data (data.eeg_raw), before common-average or bipolar re-referencing.",
   "license": "CC-BY-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -46,15 +46,15 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
     },
     {
-      "term": "electrical stimulation"
+      "term": "Electric Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004558"
     },
     {
       "term": "theta phase"
     },
     {
-      "term": "Evoked Potentials",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005071"
+      "term": "evoked potentials"
     }
   ],
   "related_identifiers": [
@@ -94,12 +94,14 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".py",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "75467d045d4980876e8bcdd65a6d9930d0b97010cedcc4d052edb6c25675a60a"
+  "source_hash": "0c71885a4da194b1bc77eb1aece385748826ad82c54985b2e2a9be1acea35007"
 }
