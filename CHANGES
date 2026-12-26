@@ -1,3 +1,6 @@
+1.0.8	2026-12-26
+  - Removed the internal source identifier from code/conversion_report.json and the converter constant; no recording, channel or event file changed.
+
 1.0.7	2026-12-25
   - Added the signal quality report under derivatives/neuralreport/. No recording, channel or event file changed.
 

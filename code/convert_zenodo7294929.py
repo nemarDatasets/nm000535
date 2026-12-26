@@ -10,7 +10,7 @@ import numpy as np, h5py
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cv3_common import *  # noqa
 
-SID = "src-literature-186"; REC = "7294929"
+SID = "zenodo-7294929"; REC = "7294929"
 SRC, OUT, REP = paths(SID); fresh(OUT)
 F = os.path.join(SRC, "files")
 SR = 1000.0
