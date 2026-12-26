@@ -1,4 +1,4 @@
-# Hippocampal responses to network-targeted intracranial stimulation (Zenodo 7294929)
+# Data and scripts pertaining to "Human hippocampal responses to network intracranial stimulation vary with theta phase"
 
 This is a derivative dataset: continuous intracranial EEG from 8 participants, downsampled by the original authors to 1000 Hz from an acquisition rate of 20 or 32 kHz, released with the MATLAB analysis code for “Human hippocampal responses to network intracranial stimulation vary with theta phase” by Sarah M Lurie, James E Kragel, Stephan U Schuele, and Joel L Voss. The source record is on Zenodo (zenodo:7294929), doi:10.5281/zenodo.7294929. This deposit is licensed CC-BY-1.0 (CC BY 1.0).
 
@@ -35,7 +35,6 @@ Every per-recording channel count was verified on disk:
 ## Directory layout
 
 ```text
-LICENSE
 dataset_description.json
 participants.tsv
 participants.json
@@ -72,4 +71,4 @@ It also reports that all subjects provided written informed consent prior to par
 
 ## License
 
-CC-BY-1.0 (Creative Commons Attribution 1.0 Generic), as in the Zenodo record; official text in `LICENSE`.
+CC-BY-1.0 (Creative Commons Attribution 1.0 Generic), as in the Zenodo record.

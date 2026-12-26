@@ -1,5 +1,5 @@
 {
-  "Name": "Hippocampal responses to network-targeted intracranial stimulation (Zenodo 7294929)",
+  "Name": "Data and scripts pertaining to \"Human hippocampal responses to network intracranial stimulation vary with theta phase\"",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-1.0",
