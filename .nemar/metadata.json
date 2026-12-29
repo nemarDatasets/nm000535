@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data and scripts pertaining to \"Human hippocampal responses to network intracranial stimulation vary with theta phase\"",
-  "description": "This derivative dataset provides continuous intracranial EEG (stereo-EEG) from 8 participants undergoing intracranial monitoring, downsampled to 1000 Hz from 20 or 32 kHz acquisition. Recordings include single-pulse and network-targeted electrical stimulation events and rest periods, used to examine how hippocampal responses to stimulation depend on theta phase. Data are converted to BIDS (BrainVision format) from the original Zenodo release.",
-  "methods_description": "Recordings used a Neuralynx ATLAS system with a scalp electrode reference and ground. Stimulation was a constant-current symmetric biphasic square wave (5 mA, 0.6 ms). Participants had no task and were free to rest. Signals are the raw data field before common-average or bipolar re-referencing.",
+  "description": "Continuous intracranial EEG (stereo-EEG) recordings from 8 participants, downsampled to 1000 Hz, during single-pulse electrical stimulation and rest periods. The dataset accompanies a study showing that human hippocampal responses to network intracranial stimulation vary with theta phase. It is a BIDS derivative of the Zenodo release, with stimulation pulses and rest periods encoded as events.",
+  "methods_description": "Recordings used a Neuralynx ATLAS system with a scalp electrode reference and ground, acquired at 20 or 32 kHz and downsampled to 1 kHz by the original authors. Stimulation was a constant-current symmetric biphasic square wave (5 mA, 0.6 ms). Participants had no task and were free to rest.",
   "license": "CC-BY-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -90,7 +90,7 @@
     "ieeg"
   ],
   "sizes": [
-    "10.84 GB (19 files)"
+    "8.16 GB (18 files)"
   ],
   "formats": [
     ".eeg",
@@ -103,5 +103,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "7d8c56230ab605c1cc36875b9d6acb13b19b87c46c427c3748c53cedc09047b6"
+  "source_hash": "1187283ed7061e9444c8c2f7309b637741f6b63c1a6e58e298426741eb11c00e"
 }
